@@ -1,8 +1,14 @@
+Drupal 12, 2026-12-15
+------------------------
+- Support for Drupal 12
+- Module works in Drupal 10.2, 11 and 12
+
+
 Drupal 11, 2026-04-22
 ------------------------
 - Support for Drupal 11
 - Module works in Drupal 10.2 and 11
-- 
+
 
 Drupal 10, 2023-05-02
 ------------------------
